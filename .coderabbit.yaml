@@ -1,0 +1,23 @@
+language: pt-BR
+reviews:
+  profile: chill
+  request_changes_workflow: false
+  high_level_summary: true
+  poem: false
+  review_status: true
+  auto_review:
+    enabled: true
+    drafts: false
+  path_instructions:
+    - path: "data*.js"
+      instructions: >
+        Conteúdo educativo para crianças (8 a 12 anos). Verifique se as respostas
+        estão corretas (o primeiro item de "o" é sempre a resposta certa), se o
+        português está claro e se o nível é adequado para crianças.
+    - path: "app.js"
+      instructions: >
+        O progresso fica no localStorage na chave "codekids-v2". Nunca mudar essa
+        chave nem a ordem das unidades/lições já existentes, senão o progresso e a
+        sequência de dias da usuária são perdidos.
+chat:
+  auto_reply: true
